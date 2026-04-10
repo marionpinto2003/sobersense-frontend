@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "SoberSense",
+    "slug": "sobersense",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "sobersense",
+    "userInterfaceStyle": "light",
+
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash.png",
+          "backgroundColor": "#111827",
+          "imageWidth": 200
+        }
+      ],
+      "expo-location",
+      "expo-notifications",
+      "expo-av",
+      "expo-sensors"
+    ],
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sobersense.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SoberSense uses location to detect when you enter selected areas and send safety reminders.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "SoberSense uses background location for geofencing safety alerts.",
+        "NSMicrophoneUsageDescription": "SoberSense records speech to estimate impairment.",
+        "NSMotionUsageDescription": "SoberSense uses motion data to analyze walking patterns."
+      }
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#111827"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECORD_AUDIO",
+        "ACTIVITY_RECOGNITION"
+      ]
+    }
+  }
+}
